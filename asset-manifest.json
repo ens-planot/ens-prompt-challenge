@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ens-prompt-challenge/static/css/main.e6c13ad2.css",
+    "main.js": "/ens-prompt-challenge/static/js/main.a0fe8362.js",
+    "static/js/453.41fec2ad.chunk.js": "/ens-prompt-challenge/static/js/453.41fec2ad.chunk.js",
+    "index.html": "/ens-prompt-challenge/index.html",
+    "main.e6c13ad2.css.map": "/ens-prompt-challenge/static/css/main.e6c13ad2.css.map",
+    "main.a0fe8362.js.map": "/ens-prompt-challenge/static/js/main.a0fe8362.js.map",
+    "453.41fec2ad.chunk.js.map": "/ens-prompt-challenge/static/js/453.41fec2ad.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a0fe8362.js"
+  ]
+}
